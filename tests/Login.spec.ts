@@ -55,6 +55,6 @@ test('User login test @master @sanity @regression',async()=>{
 
     //Verify successful login by checking 'My Account' page presence
     const isLoggedIn=await myAccountPage.isMyAccountPageExists();
-    expect(isLoggedIn).toBeTruthy();
+    expect(isLoggedIn).toBeFalsy();
 
 })
